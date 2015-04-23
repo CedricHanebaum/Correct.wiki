@@ -7,5 +7,5 @@ plugin.
 
 ---------------------
 
-### Integration
+### [Integration](https://github.com/CedricHanebaum/Correct/wiki/Integration)
 ### User Guide
